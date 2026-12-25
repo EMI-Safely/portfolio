@@ -1,0 +1,13 @@
+product_id,product_name,category,list_price,unit_cost
+101,Cast-Iron Dutch Oven,Cookware,145.0,62.0
+102,Stainless Steel Pan Set,Cookware,210.0,96.0
+103,Ceramic Knife Trio,Cookware,85.0,34.0
+201,Oak Dining Chair,Furniture,260.0,148.0
+202,Minimalist Side Table,Furniture,185.0,102.0
+203,Linen Lounge Ottoman,Furniture,320.0,189.0
+301,Brass Pendant Lamp,Lighting,130.0,49.0
+302,Smart LED Desk Lamp,Lighting,78.0,31.0
+303,Woven Floor Lantern,Lighting,115.0,52.0
+401,Bamboo Pantry Rack,Storage,92.0,38.0
+402,Modular Closet Bins,Storage,64.0,27.0
+403,Walnut Entryway Bench,Storage,240.0,134.0

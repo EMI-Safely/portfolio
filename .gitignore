@@ -1,0 +1,17 @@
+﻿# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.cache/
+
+# Excel & OS temp files
+~$*.xlsx
+~$*.xlsm
+.DS_Store
+Thumbs.db
+
+# Copyrighted EPL raw match data
+06-epl-analysis/data/*.csv
+fa/06-epl-analysis/data/*.csv
